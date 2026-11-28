@@ -36,7 +36,7 @@ def synthesize(text: str) -> bytes:
             params={"output_format": "mp3_44100_128"},
             json={
                 "text": text,
-                "model_id": os.environ.get("ELEVENLABS_MODEL", "eleven_multilingual_v2"),
+                "model_id": os.environ.get("ELEVENLABS_MODEL", "eleven_v4"),
             },
             headers={"xi-api-key": env("ELEVENLABS_API_KEY"), "Accept": "audio/mpeg"},
             timeout=(10, 90), allow_redirects=False,

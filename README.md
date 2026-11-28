@@ -45,7 +45,7 @@ Windows PowerShell 使用 $env:变量名 = '值'。真实值不要写进源码�
 
 上述两条命令会真正给配置的测试聊天发送一条语音；第二条会消耗你的 TTS 额度。看到真实语音条且能听到内容才算链路成功。需要回复指定消息时附加 --reply-to 123（使用实际消息编号，且属于当前聊天）。
 
-可选：ELEVENLABS_MODEL 修改模型，默认 eleven_multilingual_v2。本示例让声音使用账号保存的设置，不复制任何人的专属 voice ID。若想换提供方，只改 synthesize(text)；函数返回可被 FFmpeg 解码的音频 bytes。
+可选：ELEVENLABS_MODEL 修改模型，默认 eleven_v4。v4 认方括号里的英文语气标签，例如 `[softly] 晚安。`、`[chuckles] 又来了。`，标签不会被念出来，只改后面那段话的语气；旧模型（如 eleven_multilingual_v2）不认这种标签，想用旧模型就把标签去掉再送去合成。本示例让声音使用账号保存的设置，不复制任何人的专属 voice ID。若想换提供方，只改 synthesize(text)；函数返回可被 FFmpeg 解码的音频 bytes。
 
 ## 三、接进任意现有桥
 
